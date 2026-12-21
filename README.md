@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/hamza-younsi.png" width="144" alt="Hamza Younsi">
-</p>
-
 <h1 align="center">Hamza Younsi</h1>
 
 <p align="center">
